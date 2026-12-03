@@ -1,1 +1,1 @@
-FROM ghcr.io/kraken-efrei-groupe-1/kraken-dbt:latest
+FROM ghcr.io/kraken-efrei-groupe-1/kraken-dbt
